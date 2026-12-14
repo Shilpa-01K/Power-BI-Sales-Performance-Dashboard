@@ -149,3 +149,14 @@ Power-BI-Sales-Performance-Dashboard/
 * The Power BI report file (`.pbix`) is included so the report can be inspected in Power BI Desktop. GitHub displays the screenshots; it does not render the interactive PBIX report in the repository page.
 * Previous-year comparisons may show blank or zero when the source dataset does not contain prior-year transactions.
 
+ ## Dashboard Screenshots
+
+### Sales Performance Dashboard
+![Dashboard Overview](Screenshots/Dashboard_Overview.png)
+
+### Region Details
+![Region Details](Screenshots/Region-Details.png)
+
+### Performance Analyzer
+![Performance Analyzer](Screenshots/Performance_Analyzer.png)
+
